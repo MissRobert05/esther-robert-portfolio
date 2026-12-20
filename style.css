@@ -26,11 +26,15 @@ body {
     line-height: 1.6;
 }
 
-/* NAVIGATION */
-header {
+
+/* HEADER & NAVIGATION */
+
+.header {
     width: 100%;
-    padding: 22px 8%;
-    border-bottom: 1px solid rgba(165, 138, 88, 0.2);
+    padding: 25px 8%;
+    position: relative;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(165, 138, 88, 0.15);
 }
 
 .navbar {
@@ -41,31 +45,89 @@ header {
 
 .logo {
     font-family: 'Playfair Display', serif;
-    font-size: 30px;
-    color: var(--gold);
-    text-decoration: none;
+    font-size: 27px;
     font-weight: 700;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: 1px;
 }
 
 .logo span {
-    color: var(--red);
+    color: var(--gold);
 }
 
-.nav-links {
+/* HAMBURGER BUTTON */
+
+.menu-toggle {
+    width: 42px;
+    height: 42px;
+    background: transparent;
+    border: 1px solid rgba(165, 138, 88, 0.5);
+    border-radius: 50%;
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 1002;
+}
+
+.menu-toggle span {
+    width: 17px;
+    height: 1.5px;
+    background: var(--gold);
+    transition: 0.35s ease;
+}
+
+.menu-toggle.active span:first-child {
+    transform: translateY(6.5px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:last-child {
+    transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* DROPDOWN MENU */
+
+.nav-links {
+    position: absolute;
+    top: 100%;
+    right: 8%;
+    width: 240px;
+    padding: 25px;
+    background: #171717;
+    border: 1px solid rgba(165, 138, 88, 0.3);
     list-style: none;
-    gap: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: 0.35s ease;
+}
+
+.nav-links.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
 }
 
 .nav-links a {
-    text-decoration: none;
     color: var(--white);
-    font-size: 13px;
+    text-decoration: none;
+    font-size: 14px;
     transition: 0.3s;
 }
 
 .nav-links a:hover {
     color: var(--gold);
+    padding-left: 5px;
 }
 
 /* HERO SECTION */
