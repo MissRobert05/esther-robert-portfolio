@@ -1,1 +1,180 @@
 
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* COLOUR PALETTE */
+:root {
+    --black: #101010;
+    --white: #F4F0EA;
+    --red: #8D252D;
+    --gold: #A58A58;
+    --muted: #99938B;
+}
+
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+header {
+    width: 100%;
+    padding: 22px 8%;
+    border-bottom: 1px solid rgba(165, 138, 88, 0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.intro {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 8vw, 85px);
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero h2 {
+    font-size: clamp(15px, 2vw, 21px);
+    font-weight: 400;
+    color: var(--red);
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 520px;
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--black);
+    background: var(--gold);
+    padding: 13px 28px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--white);
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+section:not(.hero) {
+    padding: 90px 8%;
+    border-top: 1px solid rgba(165, 138, 88, 0.12);
+}
+
+section:not(.hero) h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+footer {
+    padding: 30px 8%;
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    border-top: 1px solid rgba(165, 138, 88, 0.2);
+}
+
+footer p:last-child {
+    color: var(--gold);
+    margin-top: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    section:not(.hero) {
+        padding: 65px 6%;
+    }
+}
+
