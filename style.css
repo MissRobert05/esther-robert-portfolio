@@ -130,29 +130,35 @@ body {
     padding-left: 5px;
 }
 
+
 /* HERO SECTION */
+
 .hero {
-    min-height: 85vh;
+    min-height: 82vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 60px 20px;
+    align-items: flex-start;
+    text-align: left;
+    padding: 100px 12% 65px;
+    position: relative;
 }
 
 .intro {
     color: var(--gold);
-    letter-spacing: 5px;
-    font-size: 13px;
-    margin-bottom: 18px;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    margin-bottom: 30px;
 }
 
 .hero h1 {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(45px, 8vw, 85px);
-    font-weight: 600;
-    margin-bottom: 15px;
+    font-size: clamp(55px, 8vw, 105px);
+    line-height: 1.08;
+    font-weight: 500;
+    max-width: 950px;
+    margin-bottom: 25px;
 }
 
 .hero h1 span {
@@ -160,33 +166,36 @@ body {
 }
 
 .hero h2 {
-    font-size: clamp(15px, 2vw, 21px);
+    font-size: 17px;
     font-weight: 400;
-    color: var(--red);
+    color: var(--white);
     margin-bottom: 20px;
+    letter-spacing: 1px;
 }
 
 .hero-description {
     max-width: 520px;
     color: var(--muted);
     font-size: 14px;
+    line-height: 2;
     margin-bottom: 35px;
 }
 
 .hero-button {
     display: inline-block;
     text-decoration: none;
-    color: var(--black);
-    background: var(--gold);
-    padding: 13px 28px;
-    font-size: 13px;
-    font-weight: 600;
-    border-radius: 3px;
-    transition: 0.3s;
+    color: var(--white);
+    background: transparent;
+    border: 1px solid var(--gold);
+    padding: 15px 28px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
 }
 
 .hero-button:hover {
-    background: var(--white);
+    background: var(--gold);
+    color: var(--black);
     transform: translateY(-3px);
 }
 
