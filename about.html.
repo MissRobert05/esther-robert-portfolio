@@ -1,1 +1,63 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about Esther Robert, AI/ML Engineer and Web Developer.">
+    <meta name="theme-color" content="#101010">
+    <title>About | Esther Robert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">ER<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open menu" aria-expanded="false"
+            aria-controls="navMenu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="about-section">
+        <div class="about-content">
+            <span class="section-label">GET TO KNOW ME</span>
+            <h2>Building Ideas Into <span>Digital Solutions.</span></h2>
+
+            <p>
+                I am an AI/ML Engineer and Web Developer passionate about
+                building innovative digital solutions. I enjoy exploring
+                technology, solving problems, and transforming ideas into
+                practical applications.
+            </p>
+
+            <p>
+                I believe in continuous learning, creative thinking,
+                and using technology to solve real-world problems.
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Esther Robert. All rights reserved.</p>
+    <p>Innovate. Build. Empower.</p>
+</footer>
+
+<script src="./script.js?v=4" defer></script>
+</body>
+</html>
+
