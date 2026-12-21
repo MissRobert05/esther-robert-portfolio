@@ -555,3 +555,13 @@ footer p:last-child {
         animation: none;
     }
 }
+
+/* BURGUNDY HERO GLOW */
+
+.hero h1 span {
+    text-shadow: 0 0 25px rgba(141, 37, 45, 0.35);
+}
+
+.hero-button:hover {
+    box-shadow: 0 0 20px rgba(141, 37, 45, 0.3);
+}
