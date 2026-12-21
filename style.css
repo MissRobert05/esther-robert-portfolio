@@ -508,3 +508,13 @@ footer p:last-child {
         animation-duration: 0.01ms;
     }
 }
+
+
+/* WATER SHIMMER */
+
+.pond-ripple {
+    box-shadow:
+        0 0 8px rgba(141, 37, 45, 0.25),
+        inset 0 0 5px rgba(165, 138, 88, 0.2);
+    will-change: transform, opacity;
+}
