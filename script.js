@@ -1,40 +1,30 @@
 
-document.addEventListener("DOMContentLoaded", () => {
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
 
-    const menuToggle = document.getElementById("menuToggle");
-    const navMenu = document.getElementById("navMenu");
+if (menuToggle && navMenu) {
 
-    if (!menuToggle || !navMenu) return;
+    menuToggle.addEventListener("click", function () {
 
-    // Open and close navigation
-    menuToggle.addEventListener("click", () => {
+        menuToggle.classList.toggle("active");
+        navMenu.classList.toggle("open");
 
-        const isOpen = navMenu.classList.toggle("open");
-
-        menuToggle.classList.toggle("active", isOpen);
+        const isOpen = navMenu.classList.contains("open");
 
         menuToggle.setAttribute("aria-expanded", isOpen);
 
-        menuToggle.setAttribute(
-            "aria-label",
-            isOpen ? "Close menu" : "Open menu"
-        );
-
     });
 
-    // Close menu after selecting a section
     navMenu.querySelectorAll("a").forEach(link => {
 
-        link.addEventListener("click", () => {
-
-            navMenu.classList.remove("open");
+        link.addEventListener("click", function () {
             menuToggle.classList.remove("active");
-
+            navMenu.classList.remove("open");
             menuToggle.setAttribute("aria-expanded", "false");
-            menuToggle.setAttribute("aria-label", "Open menu");
-
         });
 
     });
 
-});
+} else {
+    console.error("Navigation elements not found!");
+}
