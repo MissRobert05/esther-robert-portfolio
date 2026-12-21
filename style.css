@@ -436,3 +436,25 @@ footer p:last-child {
         grid-template-columns: 1fr;
     }
 }
+
+/* BURGUNDY ACCENTS */
+
+.section-label {
+    color: #8D252D;
+}
+
+.about-content h2 span {
+    color: #8D252D;
+}
+
+.skill-card {
+    border-top: 3px solid #8D252D;
+}
+
+.project-card {
+    border-top: 3px solid #8D252D;
+}
+
+.project-number {
+    color: #A58A58;
+}
