@@ -28,3 +28,17 @@ if (menuToggle && navMenu) {
 } else {
     console.error("Navigation elements not found!");
 }
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+        }
+    });
+}, {
+    threshold: 0.1
+});
+
+document.querySelectorAll("section").forEach(section => {
+    observer.observe(section);
+});
