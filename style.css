@@ -279,3 +279,39 @@ footer p:last-child {
     }
 }
 
+
+.about-section {
+    padding: 100px 12%;
+    background: #101010;
+}
+
+.about-content {
+    max-width: 850px;
+}
+
+.section-label {
+    display: inline-block;
+    color: #A58A58;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.about-content h2 span {
+    color: #A58A58;
+}
+
+.about-content p {
+    color: rgba(244, 240, 234, 0.75);
+    font-size: 15px;
+    line-height: 2;
+    max-width: 720px;
+    margin-bottom: 18px;
+}
