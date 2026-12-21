@@ -42,3 +42,26 @@ const observer = new IntersectionObserver((entries) => {
 document.querySelectorAll("section").forEach(section => {
     observer.observe(section);
 });
+
+
+/* POND WATER RIPPLE INTERACTION */
+
+document.addEventListener("pointerdown", function (event) {
+
+    if (event.pointerType === "touch" || event.pointerType === "mouse") {
+
+        const ripple = document.createElement("span");
+
+        ripple.classList.add("pond-ripple");
+
+        ripple.style.left = event.clientX + "px";
+        ripple.style.top = event.clientY + "px";
+
+        document.body.appendChild(ripple);
+
+        setTimeout(() => {
+            ripple.remove();
+        }, 1300);
+    }
+
+});
