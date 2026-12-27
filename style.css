@@ -683,30 +683,28 @@ main {
 
 .hero-image {
     width: 100%;
-    max-width: 460px;
+    max-width: 500px;
     justify-self: end;
     position: relative;
-    overflow: hidden;
+    isolation: isolate;
+    overflow: visible;
     border: none;
     border-radius: 0;
     background: transparent;
     box-shadow: none;
 }
 
-.hero-image {
-    isolation: isolate;
-}
-
 .hero-image::before {
     content: "";
     position: absolute;
-    inset: 12% 5%;
+    inset: 8%;
     background: radial-gradient(
         ellipse,
-        rgba(141, 37, 45, 0.22),
-        transparent 70%
+        rgba(141, 37, 45, 0.28) 0%,
+        rgba(141, 37, 45, 0.10) 42%,
+        transparent 75%
     );
-    filter: blur(45px);
+    filter: blur(55px);
     z-index: -1;
 }
 
