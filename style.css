@@ -719,6 +719,21 @@ main {
     mask-image: none;
 }
 
+.hero-image img {
+    -webkit-mask-image: radial-gradient(
+        ellipse 88% 88% at 50% 48%,
+        #000 65%,
+        rgba(0, 0, 0, 0.85) 78%,
+        transparent 100%
+    );
+    mask-image: radial-gradient(
+        ellipse 88% 88% at 50% 48%,
+        #000 65%,
+        rgba(0, 0, 0, 0.85) 78%,
+        transparent 100%
+    );
+}
+
 @media (max-width: 700px) {
     .hero {
         grid-template-columns: 1fr;
