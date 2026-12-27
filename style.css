@@ -708,7 +708,9 @@ main {
         url("./images/images/esther-robert.png");
     background-repeat: no-repeat;
     background-position: center center;
-    background-size: cover;
+    background-size: contain;
+background-position: right center;
+background-color: #101010;
     background-attachment: fixed;
 }
 
