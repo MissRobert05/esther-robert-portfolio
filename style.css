@@ -762,3 +762,17 @@ main {
         margin-right: auto;
     }
 }
+
+@media (max-width: 600px) {
+    .hero {
+        background-attachment: scroll;
+        background-position: 60% center;
+        background-size: cover;
+        min-height: 85vh;
+        padding: 110px 7% 70px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+}
