@@ -616,3 +616,29 @@ footer p:last-child {
 .contact-links a:hover {
     color: #8D252D;
 }
+
+/* GLOBAL FOOTER */
+
+footer {
+    padding: 30px 12%;
+    background: #101010;
+    border-top: 1px solid rgba(165, 138, 88, 0.25);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+footer p {
+    color: rgba(244, 240, 234, 0.65);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 600px) {
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
