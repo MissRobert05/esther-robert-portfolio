@@ -699,13 +699,19 @@ main {
     padding: 110px 10% 70px;
     background-color: #101010;
     background-image:
-        linear-gradient(
-            90deg,
-            rgba(16,16,16,0.88) 0%,
-            rgba(16,16,16,0.48) 45%,
-            rgba(16,16,16,0.08) 100%
-        ),
-        url("./images/images/esther-robert.png");
+    linear-gradient(
+        90deg,
+        #101010 0%,
+        rgba(16,16,16,0.85) 20%,
+        rgba(16,16,16,0.25) 55%,
+        transparent 85%
+    ),
+    radial-gradient(
+        ellipse at 72% 50%,
+        transparent 35%,
+        #101010 85%
+    ),
+    url("./images/images/esther-robert.png");
     background-repeat: no-repeat;
     background-position: center center;
     background-size: contain;
