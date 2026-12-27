@@ -565,3 +565,11 @@ footer p:last-child {
 .hero-button:hover {
     box-shadow: 0 0 20px rgba(141, 37, 45, 0.3);
 }
+
+/* ACTIVE NAVIGATION */
+
+.nav-links a.active {
+    color: #8D252D;
+    border-bottom: 2px solid #8D252D;
+    padding-bottom: 6px;
+}
