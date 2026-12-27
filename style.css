@@ -716,18 +716,17 @@ main {
     height: 540px;
     object-fit: cover;
     object-position: center 25%;
-    mix-blend-mode: normal;
-    -webkit-mask-image: linear-gradient(
-        to bottom,
-        #000 75%,
-        transparent 100%
-    );
-    mask-image: linear-gradient(
-        to bottom,
-        #000 75%,
-        transparent 100%
-    );
+    filter: brightness(0.82) contrast(1.08);
+    -webkit-mask-image:
+        linear-gradient(to bottom, #000 65%, transparent 100%),
+        linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to bottom, #000 65%, transparent 100%),
+        linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    mask-composite: intersect;
 }
+
 @media (max-width: 700px) {
     .hero {
         grid-template-columns: 1fr;
