@@ -783,11 +783,11 @@ main {
 
     .hero-image {
         justify-self: center;
-        max-width: 320px;
+        max-width: 400px;
     }
 
     .hero-image img {
-        height: 390px;
+        height: 450px;
     }
 
     .hero-description {
